@@ -6,17 +6,15 @@ I am building practical cybersecurity skills through hands-on projects, lab inve
 
 I maintain a practical cybersecurity fieldbook with projects, lab write-ups, notes, cheatsheets, and hands-on security documentation.
 
-```text
-https://ch0kan.github.io/security-fieldbook/
-```
+[Security Fieldbook](https://ch0kan.github.io/security-fieldbook/)
 
 ## Featured Projects
 
 | Project | Focus | Repository |
 |---|---|---|
-| SSRF Request Mapper | Offensive / Secure Coding | https://github.com/ch0kan/ssrf-request-mapper |
-| Windows Persistence Triage Reporter | Defensive / PowerShell | https://github.com/ch0kan/windows-persistence-triage-reporter |
-| CVE Patch Autopsy: Path Traversal | Research / Secure Coding | https://github.com/ch0kan/cve-patch-autopsy-path-traversal |
+| SSRF Request Mapper | Offensive / Secure Coding | [GitHub repo](https://github.com/ch0kan/ssrf-request-mapper) |
+| Windows Persistence Triage Reporter | Defensive / PowerShell | [GitHub repo](https://github.com/ch0kan/windows-persistence-triage-reporter) |
+| CVE Patch Autopsy: Path Traversal | Research / Secure Coding | [GitHub repo](https://github.com/ch0kan/cve-patch-autopsy-path-traversal) |
 
 ## Current Focus
 
