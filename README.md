@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Antonie
 
-<!--
-**ch0kan/ch0kan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am building practical cybersecurity skills through hands-on projects, lab investigations, technical notes, and security write-ups.
 
-Here are some ideas to get you started:
+## Cybersecurity Portfolio
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I maintain a practical cybersecurity fieldbook with projects, lab write-ups, notes, cheatsheets, and hands-on security documentation.
+
+```text
+https://ch0kan.github.io/security-fieldbook/
+```
+
+## Featured Projects
+
+| Project | Focus | Repository |
+|---|---|---|
+| SSRF Request Mapper | Offensive / Secure Coding | https://github.com/ch0kan/ssrf-request-mapper |
+| Windows Persistence Triage Reporter | Defensive / PowerShell | https://github.com/ch0kan/windows-persistence-triage-reporter |
+| CVE Patch Autopsy: Path Traversal | Research / Secure Coding | https://github.com/ch0kan/cve-patch-autopsy-path-traversal |
+
+## Current Focus
+
+- Networking and web security fundamentals
+- Offensive security methodology
+- Defensive security and Windows triage
+- Security tooling with Python and PowerShell
+- Clear technical documentation
